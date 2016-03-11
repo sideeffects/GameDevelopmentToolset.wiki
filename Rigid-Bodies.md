@@ -1,4 +1,4 @@
-# Fracture Rig
+# Fracture Animation Export
 
 This tool is designed for exporting a packed rigid body simulation as an FBX file. Typically, this is used for rigged animation sequences such as a building collapsing in a game engine. The general process looks like this:
 
