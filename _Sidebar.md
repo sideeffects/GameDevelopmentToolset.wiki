@@ -1,6 +1,5 @@
 Game Development Shelf
 ===============
----
 * [[Home]]
 
 Help
