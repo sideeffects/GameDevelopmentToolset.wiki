@@ -6,6 +6,6 @@ Welcome to the Game Development Shelf! This wiki is currently under construction
 
 * Experimental: This branch is full of raw ideas. Things that may or may not become features and are simply quick thoughts. Tools in this branch will likely not have any comments or documentation.
 
-* Features: Right now, there is **Destruction** and **Cloth**. The tools in these branches are features that people have requested and have a high possibility of being used in production. Eventually, these tools will be filled out with comments and internal documentation. If the tool is in its initial stages, it'll require significant usage before being implemented in the main release branch. If the tool is already in the main release branch, then the feature branch will be used for hot fixes or added more tools for the specified topic.
+* Features: These branches are areas for tools to go under the gauntlet. The tools contained should be near completion if pushed to the repository. This is where pull-requests should also be made if creating a new feature. If it turns out plenty of features are being added or modified, a beta branch might be created to keep the main branch as _gold_ as possible.
 
 Please feel free to fork these repositories and make them your own! I also highly encourage you to make pull requests if you have a polished feature and file issues for bugs/feature requests. The main goal is for these tools to become community tools that everyone can use. So, feel free to contribute!
