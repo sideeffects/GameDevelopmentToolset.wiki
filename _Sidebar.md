@@ -1,9 +1,9 @@
 Game Development Shelf
 ===============
 ---
-[[Home]]
+* [[Home]]
 
 Help
 ---
-[[How-to-contribute!]]
-[[How-to-install]]
+* [[How-to-contribute!]]
+* [[How-to-install]]
