@@ -4,5 +4,5 @@ Game Development Shelf
 
 Help
 ---
-* [[How-to-contribute!]]
-* [[How-to-install]]
+* [[How to Contribute]]
+* [[How to Install]]
