@@ -12,10 +12,13 @@
 * [[Vertex Animation Texture]]
 
 ###OBJ Tools
+* [[Velocity Grid Exporter]]
 
 ###SHOP Tools
+* [[Velocity Shader]]
 
 ###SOP Tools
+* [[Vertex Animation UV]]
 
 ###VFX Samples
 
