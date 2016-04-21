@@ -5,7 +5,7 @@ Game Development Shelf
 Desktop
 ---
 
-Digital Assets
+[[Digital Assets]]
 ---
 
 Shelf
