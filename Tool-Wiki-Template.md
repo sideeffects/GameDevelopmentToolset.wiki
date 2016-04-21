@@ -42,7 +42,7 @@ This should contain information that would be beneficial for the end-user with a
 
 `Single line of code`
 
-    Lots of code 1
+    lots of code 1
     lots of code 2
     lots of code 3
     lots of code 4
