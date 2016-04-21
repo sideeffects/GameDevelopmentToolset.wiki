@@ -2,7 +2,7 @@ This should be some sort of overview of the tool.
 
 Optional secondary overview.
 
-Quick Links
+##Quick Links
 * [Inputs](#inputs)
 * [Outputs](#outputs)
 * [Parameters](#parameters)
