@@ -22,7 +22,7 @@
 
 ###VFX Samples
 
-##Shelf
+##Shelves
 
 ##Help
 * [[How to contribute]]
