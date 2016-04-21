@@ -6,3 +6,4 @@ Help
 ---
 * [[How to contribute]]
 * [[How to install]]
+* [[Tool Wiki Template]]
