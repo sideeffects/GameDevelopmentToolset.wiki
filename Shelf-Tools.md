@@ -1,0 +1,1 @@
+Shelf tools specialize in generating and destroying nodes.
