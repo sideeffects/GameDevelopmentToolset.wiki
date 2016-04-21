@@ -1,4 +1,6 @@
-Welcome to the Game Development Shelf! **This wiki is currently under construction :)**
+Welcome to the Game Development Toolset!
+
+**This wiki is currently under construction :)**
 
 # Layout of the repository branches
 
