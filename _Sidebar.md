@@ -1,18 +1,18 @@
-Game Development Shelf
-===============
+#Game Development Shelf
 * [[Home]]
 
-Desktop
----
+##Desktop
 
-[[Digital Assets]]
----
+##[[Digital Assets]]
+###COP Tools
+###OBJ Tools
+###SHOP Tools
+###SOP Tools
+###VFX Samples
 
-Shelf
----
+##Shelf
 
-Help
----
+##Help
 * [[How to contribute]]
 * [[How to install]]
 * [[Tool Wiki Template]]
