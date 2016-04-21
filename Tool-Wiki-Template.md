@@ -1,4 +1,3 @@
-#Tool Name
 This should be some sort of overview of the tool.
 
 Optional secondary overview.
