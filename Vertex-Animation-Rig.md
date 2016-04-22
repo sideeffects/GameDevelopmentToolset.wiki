@@ -14,7 +14,7 @@ This tool is quite simple to get going. There are only a couple things you need 
 
 ##Using this tool
 
-1. Select the SOP node for processing.
+1. Select the **SOP node** for processing.
 2. Click the tool's button!
 3. Export the resulting /obj/FBX_EXPORT subnet (might have a number appended if one exists) to an FBX file.
 
