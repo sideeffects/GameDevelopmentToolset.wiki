@@ -4,7 +4,7 @@ Optional secondary overview.
 
 ##Quick Links
 * [Pre-Flight](#pre-flight)
-* [Using the tool](#using-the-tool)
+* [Using this tool](#using-this-tool)
 * [Technical Information](#technicalinformation)
 * [Limits](#limits)
 
@@ -15,7 +15,7 @@ This should describe any process that needs to happen before using this node. So
 * Item 2
 * Item 3
 
-##Using the tool
+##Using this tool
 This should describe the typical usage in a series of steps.
 
 1. Step 1
