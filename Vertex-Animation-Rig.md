@@ -1,52 +1,32 @@
-This should be some sort of overview of the tool.
-
-Optional secondary overview.
+This tool takes any SOP node, creates a subnet (/obj/FBX_EXPORT) containing a skeleton with a bone generated per point, and then keyframes their positions based on animated geometry. Typical usage: Cloth sequences.
 
 ##Quick Links
-* [Inputs](#inputs)
-* [Outputs](#outputs)
-* [Parameters](#parameters)
+* [Pre-Flight](#pre-flight)
+* [Using this tool](#using-this-tool)
 * [Technical Information](#technicalinformation)
 * [Limits](#limits)
 
-##Inputs
-1. Input 1
-    
-    Description. Remember to leave a space above and press space 4 times to indent.
-2. Input 2
+##Pre-Flight
+This tool is quite simple to get going. There are only a couple things you need to know:
 
-    Description
-3. Input 3
+* The timeline is set to the range you intend to export. If your timeline is set to 1-240, this tool will generate 240 keyframes from 1-240.
+* The animation is created at the SOP level or imported back into the SOP level (ex. fetched geometry from a DOP simulation).
 
-    Description
+##Using this tool
 
-##Outputs
-1. Output 1
-
-    Description
-
-##Parameters
-* Parameter 1
-
-    Usage
-* Parameter 2
-
-    Usage
-* Parameter 3
-
-    Usage
+1. Select the SOP node for processing.
+2. Click the tool's button!
+3. Export the resulting /obj/FBX_EXPORT subnet (might have a number appended if one exists) to an FBX file.
 
 ##Technical Information
-This should contain information that would be beneficial for the end-user with an advanced Houdini background. Things such as attribute modifications, algorithms that could be modified, etc.
+This tool works by running the following steps:
 
-`Single line of code`
-
-    lots of code 1
-    lots of code 2
-    lots of code 3
-    lots of code 4
-    lots of code 5
-    lots of code 6
+1. Find all the points of the SOP geometry.
+2. Generate a subnet to contain all the new nodes (/obj/FBX_RESULT).
+3. Generate a bone per point in the subnet.
+4. Animate the position of the bones according to the point's position change.
+5. Duplicate the mesh into the subnet.
+6. Skin the mesh by assigning each point a skin weight of 1 according to its respective bone.
 
 ##Limits
-Does the tool only work with certain cases? Is there a workflow that users keep doing even though the tool says it's not supposed to be used that way? Here's a little spot to let them know ;)
+There is a **Keyframe Reducer** function included in the package that optimizes for the most part. It simply culls keyframes that haven't really changed a whole lot depending on a predetermined threshold. It could use some work to optimize this tool better.
