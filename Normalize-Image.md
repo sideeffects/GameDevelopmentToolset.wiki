@@ -1,6 +1,4 @@
-This should be some sort of overview of the tool.
-
-Optional secondary overview.
+This tool is designed to go through every pixel and normalize the RGB channels. The primary usage is for handling images with deep data. An example would be rendering the velocity field of a simulation.
 
 ##Quick Links
 * [Inputs](#inputs)
@@ -10,43 +8,21 @@ Optional secondary overview.
 * [Limits](#limits)
 
 ##Inputs
-1. Input 1
+1. Image
     
-    Description. Remember to leave a space above and press space 4 times to indent.
-2. Input 2
-
-    Description
-3. Input 3
-
-    Description
+    This is the image you want to process.
 
 ##Outputs
-1. Output 1
+1. Normalized Image
 
-    Description
+    The resulting image will have all the RGB values of the pixels shifted into 0-1 space.
 
 ##Parameters
-* Parameter 1
+* Premultiplied Alpha
 
-    Usage
-* Parameter 2
-
-    Usage
-* Parameter 3
-
-    Usage
+    This parameter allows for the alpha channel to be used as a mask. Otherwise, all the empty space will also be processed.
 
 ##Technical Information
-This should contain information that would be beneficial for the end-user with an advanced Houdini background. Things such as attribute modifications, algorithms that could be modified, etc.
+This is using a standard normalizing algorithm.
 
-`Single line of code`
-
-    lots of code 1
-    lots of code 2
-    lots of code 3
-    lots of code 4
-    lots of code 5
-    lots of code 6
-
-##Limits
-Does the tool only work with certain cases? Is there a workflow that users keep doing even though the tool says it's not supposed to be used that way? Here's a little spot to let them know ;)
+`Result = (initialValue + minValue) / maxValue`
