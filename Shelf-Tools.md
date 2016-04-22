@@ -1,1 +1,3 @@
-Shelf tools specialize in generating and destroying nodes.
+When it comes to working in Houdini, shelf tools provide an incredible convenience. It allows Technical Artists to build tools that can easily generate and destroy nodes. To make the artist's life easier, it also allows TAs to create nice user interfaces using Qt.
+
+You could either code your Python tool using Houdini's UI, or you can source external files. To see how it works, right-click and look at any of the Game Development shelf tools. This methods allows for the ability to use editors like Atom without changing any environment variables by hand.
