@@ -21,7 +21,17 @@
 
 ###VFX Samples
 
-##Shelf Tools
+##[[Shelf Tools]]
+
+###Cloth
+* [[Vertex Animation Rig]]
+
+###Rigid Bodies
+* [[Fracture Animation Export]]
+* [[Fracture Static Export]]
+
+###Utilities
+* [[Keyframe Reducer]]
 
 ##Help
 * [[How to contribute]]
