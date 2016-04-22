@@ -7,7 +7,6 @@ _This tool was designed to work in conjunction with the Vertex Animation Texture
 * [Using this tool](#using-this-tool)
 * [Parameters](#parameters)
 * [Technical Information](#technicalinformation)
-* [Limits](#limits)
 
 ##Pre-Flight
 There are a couple tips to working with this tool.
