@@ -7,7 +7,6 @@
 
 ###COP Tools
 * [[Normalize Image]]
-* [[Pixel Limiter]]
 * [[Vertex Animation Normal]]
 * [[Vertex Animation Texture]]
 
