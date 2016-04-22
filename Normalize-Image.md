@@ -5,7 +5,6 @@ This tool is designed to go through every pixel and normalize the RGB channels. 
 * [Outputs](#outputs)
 * [Parameters](#parameters)
 * [Technical Information](#technicalinformation)
-* [Limits](#limits)
 
 ##Inputs
 1. Image
