@@ -36,4 +36,5 @@
 ##Help
 * [[How to contribute]]
 * [[How to install]]
-* [[Tool Wiki Template]]
+* [[Node Wiki Template]]
+* [[Shelf Wiki Template]]
