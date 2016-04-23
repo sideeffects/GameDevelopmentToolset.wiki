@@ -17,7 +17,6 @@
 * [[Velocity Shader]]
 
 ###SOP Tools
-* [[Vertex Animation UV]]
 
 ###VFX Samples
 
