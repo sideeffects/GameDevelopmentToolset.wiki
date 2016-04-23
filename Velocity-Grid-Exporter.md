@@ -23,5 +23,11 @@ Documentation in-progress!
 * Voxel Size
 
     This is the final voxel size of the grid in the file.
+* Single Frame
+
+    Export the current frame?
+* Frame Range
+
+    This allows for the ability to render multiple frames to create a velocity field animation. As far as I know, Unreal Engine 4 doesn't allow for multiple frames to be processed. Need to check on that.
 
 More information about this will come in the future!
