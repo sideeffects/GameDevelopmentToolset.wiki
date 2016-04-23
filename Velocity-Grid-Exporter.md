@@ -1,52 +1,27 @@
-This should be some sort of overview of the tool.
+_This was a tool that was actually created by [Benny Yang](https://www.orbolt.com/asset/Benny::UE4_velocitygridexporter). It'll take any Fluid, Particle, or Pyro simulation and generate a velocity field out of it._
 
-Optional secondary overview.
+_The output is an .fga file which I believe is a format that's only specific to Unreal Engine 4._
+
+Documentation in-progress!
 
 ##Quick Links
 * [Inputs](#inputs)
-* [Outputs](#outputs)
 * [Parameters](#parameters)
-* [Technical Information](#technicalinformation)
-* [Limits](#limits)
 
 ##Inputs
-1. Input 1
+1. DOP Network
     
-    Description. Remember to leave a space above and press space 4 times to indent.
-2. Input 2
-
-    Description
-3. Input 3
-
-    Description
-
-##Outputs
-1. Output 1
-
-    Description
+    The only input this tool requires is a DOP network.
 
 ##Parameters
-* Parameter 1
+* FGA Path
 
-    Usage
-* Parameter 2
+    The output path for the .fga file.
+* Simulation Type
 
-    Usage
-* Parameter 3
+    The type of simulation that needs to be processed.
+* Voxel Size
 
-    Usage
+    This is the final voxel size of the grid in the file.
 
-##Technical Information
-This should contain information that would be beneficial for the end-user with an advanced Houdini background. Things such as attribute modifications, algorithms that could be modified, etc.
-
-`Single line of code`
-
-    lots of code 1
-    lots of code 2
-    lots of code 3
-    lots of code 4
-    lots of code 5
-    lots of code 6
-
-##Limits
-Does the tool only work with certain cases? Is there a workflow that users keep doing even though the tool says it's not supposed to be used that way? Here's a little spot to let them know ;)
+More information about this will come in the future!
