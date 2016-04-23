@@ -16,8 +16,6 @@
 ###SHOP Tools
 * [[Velocity Shader]]
 
-###SOP Tools
-
 ###VFX Samples
 
 ##[[Shelf Tools]]
